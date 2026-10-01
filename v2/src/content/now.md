@@ -1,6 +1,16 @@
 ---
-updated: 2026-09-21
+updated: 2026-10-01
 ---
+
+## October 2026
+
+- 🇩🇰 Still making the most of my exchange in Denmark
+  - Doing a lot of sport 🏃🚴⚽🏐 _(connect on [Strava](https://www.strava.com/athletes/favo02)!)_
+  - Bonding 🫂 with new friends
+- 📚 Working _hard_ (😹) towards the upcoming exams (yes, I also have to study):
+  - Learning 🧩Isabelle/HOL for [Interactive Proof Assistants](https://kurser.ku.dk/course/ndak23006u/2026-2027), enjoying it a lot
+  - Hating PyTorch for 💬[Natural Language Processing](https://kurser.ku.dk/course/ndak18000u/2026-2027). Meh, I really ~~hate~~ don't like ML/AI
+  - _Project repos coming soon..._
 
 ## Late August and September 2026
 
