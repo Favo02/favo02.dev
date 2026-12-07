@@ -1,16 +1,35 @@
 ---
-updated: 2026-10-01
+updated: 2026-12-07
 ---
+
+<!-- TODO: add TV Series / Books? -->
+
+## Early December 2026
+
+- 🧑‍💻 Playing [Advent of Code 2026](https://adventofcode.com/2026/) puzzles [(solutions)](https://github.com/Favo02/advent-of-code/tree/main/2026)
+- 🏐 Played a super fun beach volley tournament with [KU sports](https://www.kustudenteridraet.dk/)!
+- 🍝🫂 Time for a lot of international dinners with friends
+- _Month still in progress..._
+
+## November 2026
+
+- 🧑‍💻 Playing [everybody.codes 2026](https://everybody.codes/event/2026/quests) puzzles [(solutions)](https://github.com/Favo02/competitive-programming/tree/main/everybody-codes/2026). _Given up midway, midnight release times just don't work for me. I can't be there most of the days, and without competition, it's no fun._
+- 🇸🇪 Visited Stockholm, really enjoyed the 🏰architecture and the small hills
+- 📚 Started two new courses:
+  - Learning [Futhark](https://futhark-lang.org/) for 🔃[Data Parallel Programming](https://kurser.ku.dk/course/ndak21006u/2026-2027), I love functional stuff
+  - ~~Boring stuff~~ Interesting concepts with 🚦[Advanced Computer Systems](https://kurser.ku.dk/course/ndak15006u/2026-2027)
+- 🫂🇩🇰 Spent a looooot of time with friends
+- 🫠 Unfortunately way less 🏃running and 🚴cycling, but keeping up with a lot of 🏐volley
 
 ## October 2026
 
 - 🇩🇰 Still making the most of my exchange in Denmark
-  - Doing a lot of sport 🏃🚴⚽🏐 _(connect on [Strava](https://www.strava.com/athletes/favo02)!)_
-  - Bonding 🫂 with new friends
+  - Doing a lot of sports 🏃🚴⚽🏐 _(connect on [Strava](https://www.strava.com/athletes/favo02)!)_
+  - Got really 💊sick (Danish weather...), had to pause all activities for a while
+  - Played my first indoor 🏐volleyball tournament (while sick) with [KU sports](https://www.kustudenteridraet.dk/), super super fun!
 - 📚 Working _hard_ (😹) towards the upcoming exams (yes, I also have to study):
   - Learning 🧩Isabelle/HOL for [Interactive Proof Assistants](https://kurser.ku.dk/course/ndak23006u/2026-2027), enjoying it a lot
-  - Hating PyTorch for 💬[Natural Language Processing](https://kurser.ku.dk/course/ndak18000u/2026-2027). Meh, I really ~~hate~~ don't like ML/AI
-  - _Project repos coming soon..._
+  - Hating PyTorch for 💬[Natural Language Processing](https://kurser.ku.dk/course/ndak18000u/2026-2027). _Meh, I really hate ML/AI, I might drop this course..._
 
 ## Late August and September 2026
 
@@ -20,7 +39,7 @@ updated: 2026-10-01
   - Met many 👥 new people and worked hard to find my 🫂 own group
   - Adjusted to a new ⏰ routine
   - Cycled a ton 🚲
-  - Started playing 🏐 volleyball with KU sports
+  - Started playing 🏐 volleyball with [KU sports](https://www.kustudenteridraet.dk/)
 - 🏃💨 Ran my first official race: the [World Athletics Road Running Championships Copenhagen 2026 5K](https://worldathletics.org/en/competitions/world-athletics-road-running-championships/copenhagen26)
   - Smashed my old 🏅 PB with a time of [20:40](https://live.wrrc26.dk/5k/en/runner/?bib=53301) _[(strava activity)](https://www.strava.com/activities/20242855656)_
   - More eager than ever to keep 🚀 improving
@@ -55,4 +74,4 @@ updated: 2026-10-01
 
 ## Work in progress
 
-- Slowly reconstructing what I've done in the past few months...
+- _Sooner or later I will reconstruct previous months..._
