@@ -1,19 +1,21 @@
 ---
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 <!-- TODO: add TV Series / Books? -->
 
-## Early December 2026
+## December 2026
 
-- 🧑‍💻 Playing [Advent of Code 2026](https://adventofcode.com/2026/) puzzles [(solutions)](https://github.com/Favo02/advent-of-code/tree/main/2026)
+- 🧑‍💻 Solved [Advent of Code 2026](https://adventofcode.com/2026/) puzzles [(solutions)](https://github.com/Favo02/advent-of-code/tree/main/2026)
 - 🏐 Played a super fun beach volley tournament with [KU sports](https://www.kustudenteridraet.dk/)!
-- 🍝🫂 Time for a lot of international dinners with friends
-- _Month still in progress..._
+- 🇳🇴 Took a quick trip to Narvik (in the ❄️arctic circle) to enjoy the 🔭🟢northern lights
+- 📚 Working on a lot of assignments for 🔃[Data Parallel Programming](https://kurser.ku.dk/course/ndak21006u/2026-2027) and 🚦[Advanced Computer Systems](https://kurser.ku.dk/course/ndak15006u/2026-2027)
+- 🍝🫂🇩🇰 Time for a lot of international dinners with friends before holidays
+- ✈️🇮🇹 Back to Italy for 🎄Christmas holidays: some 👨‍👩‍👦family and 🫂friends time (and a lot of 💤catch-up sleep)
 
 ## November 2026
 
-- 🧑‍💻 Playing [everybody.codes 2026](https://everybody.codes/event/2026/quests) puzzles [(solutions)](https://github.com/Favo02/competitive-programming/tree/main/everybody-codes/2026). _Given up midway, midnight release times just don't work for me. I can't be there most of the days, and without competition, it's no fun._
+- 🧑‍💻 Solved [everybody.codes 2026](https://everybody.codes/event/2026/quests) puzzles [(solutions)](https://github.com/Favo02/competitive-programming/tree/main/everybody-codes/2026). _Given up midway, midnight release times just don't work for me. I can't be there most of the days, and without competition, it's no fun._
 - 🇸🇪 Visited Stockholm, really enjoyed the 🏰architecture and the small hills
 - 📚 Started two new courses:
   - Learning [Futhark](https://futhark-lang.org/) for 🔃[Data Parallel Programming](https://kurser.ku.dk/course/ndak21006u/2026-2027), I love functional stuff
